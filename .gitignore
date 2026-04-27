@@ -1,0 +1,30 @@
+# Secrets
+.env
+
+# Dependencies
+node_modules/
+dist/
+
+# System files
+.DS_Store
+.vscode/
+.idea/
+
+# Build outputs
+*.apk
+*.log
+android/app/build/
+android/.gradle/
+android/build/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ML Model Binaries 
+ML/*.pkl
+
+# Scratch & temp
+scratch/
