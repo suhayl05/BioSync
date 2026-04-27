@@ -1,5 +1,6 @@
 # Secrets
 .env
+www/js/config.js
 
 # Dependencies
 node_modules/
